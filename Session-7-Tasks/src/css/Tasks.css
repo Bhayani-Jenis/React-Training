@@ -1,0 +1,23 @@
+.task-list{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.search{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+}
+
+.task-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+
+.complete{
+    text-decoration: line-through;
+}
