@@ -1,0 +1,40 @@
+.main-container{
+    display: flex;
+    gap: 2px;
+    flex-direction: column;
+}
+
+.page-btn{
+    width: 100px;
+    height: auto;
+    margin: 20px;
+}
+
+.searchbar{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.productContainer {
+    display: flex;
+    gap: 10px; 
+}
+
+.allproduct {
+    flex: 4; 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+}
+
+.cartProducts {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
